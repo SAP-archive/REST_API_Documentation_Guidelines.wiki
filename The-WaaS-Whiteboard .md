@@ -21,6 +21,7 @@ Here’s a quick example, ripped straight from some published documentation. I�
 
 In a language that doesn’t natively use articles, we might understand that sentence implicitly. But in English, we are missing a great deal of context. How do we know whether this sentence means: 
 * There is only one plug-in provided and this is it, baby.
+
 — OR —
 * One of the many plug-ins we provide is called service-sdk-generator-maven-plugin.
 
