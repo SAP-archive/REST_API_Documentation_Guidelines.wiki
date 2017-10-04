@@ -1,0 +1,2 @@
+# WaaT is WaaS?
+WaaS stands for Writing-as-a-Service and the WaaS blog is your one-stop shop for tips and infotainment related to API content creation, grammar, and technical writing style and best practices. 
