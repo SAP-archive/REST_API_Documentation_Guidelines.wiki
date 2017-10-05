@@ -1,6 +1,6 @@
 # Writing-as-a-Service contents
 
-<img src="/blob/guidelines_adjustments/img/DocGuidelinesOview.png" width="1400" height="400" alt="Consistency is key.">
+<img src="/img/DocGuidelinesOview.png" width="1400" height="400" alt="Consistency is key.">
 
 |**Welcome**|**Blogs**|Webinars|
 |--------|--------|--------|
