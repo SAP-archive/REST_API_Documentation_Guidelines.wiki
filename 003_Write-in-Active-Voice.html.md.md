@@ -24,7 +24,7 @@ How can you avoid referring to yourself or others when you can't use passive voi
 
 >“An error was made in the old version that caused a system outage. A system update would have mitigated the effects of the outage if you had already performed it. We recommend that you update your system if you had not done so before the outage.” 
 
-This is necessary information for users, but oftentimes we don’t want to point fingers (Frank spilled a beer on the old code) or, in this case, refer to ourselves (we totally messed up). So how can we avoid using passive voice? What would you change? Let’s restructure the sentence to put an actor first in each sentence, followed by its action: 
+This is necessary information for users, but oftentimes we don’t want to point fingers (Frank spilled a beer on the old code) or, in this case, refer to ourselves (we totally messed up). So how can we avoid using passive voice while not referring to ourselves? What would you change? Let’s restructure the sentence to put an actor first in each sentence, followed by its action: 
 
 >“A system outage occurred for five minutes at 4:00 AM for users running v1. If you are still using v1, update to v2 as soon as possible. The update corrects issues in v1 that can lead to outages.” 
 
