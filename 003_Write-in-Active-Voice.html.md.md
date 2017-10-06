@@ -34,7 +34,7 @@ Even though we have a more informal vibe here at WaaS, technical documentation i
 
 That said, the whole passive voice issue is so confusing that even Strunk and White, the authors of that ubiquitous college style guide, The Elements of Style, got it wrong in three out of four of their examples of passive voice. I’ll leave you with a few links that you can peruse to check on your own writing, get to know the whole, hairy story of passive voice, and see how even the masters can get it wrong. 
 
-[“Active Voice Versus Passive Voice” by Grammar Girl](http://www.quickanddirtytips.com/education/grammar/active-voice-versus-passive-voice) 
-[“50 Years of Stupid Grammar Advice” by Geoffrey K. Pullum, in the Chronicle of Higher Education](http://www.chronicle.com/article/50-Years-of-Stupid-Grammar/25497) 
-[“Writing Tip: Use active, not passive, sentences” on PlainLanguage.gov](http://www.plainlanguage.gov/howto/quickreference/dash/dashactive.cfm) 
-[“Use the active voice” by The Writing Center at the University of Wisconsin](https://writing.wisc.edu/Handbook/CCS_activevoice.html)
+* [“Active Voice Versus Passive Voice” by Grammar Girl](http://www.quickanddirtytips.com/education/grammar/active-voice-versus-passive-voice) 
+* [“50 Years of Stupid Grammar Advice” by Geoffrey K. Pullum, in the Chronicle of Higher Education](http://www.chronicle.com/article/50-Years-of-Stupid-Grammar/25497) 
+* [“Writing Tip: Use active, not passive, sentences” on PlainLanguage.gov](http://www.plainlanguage.gov/howto/quickreference/dash/dashactive.cfm) 
+* [“Use the active voice” by The Writing Center at the University of Wisconsin](https://writing.wisc.edu/Handbook/CCS_activevoice.html)
