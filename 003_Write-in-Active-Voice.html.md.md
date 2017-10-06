@@ -28,7 +28,7 @@ This is necessary information for users, but oftentimes we don’t want to point
 
 >“A system outage occurred for five minutes at 4:00 AM for users running v1. If you are still using v1, update to v2 as soon as possible. The update corrects issues in v1 that can lead to outages.” 
 
-Voila. We just made the notification easy to read, difficult to misunderstand, and laid no blame. (You’re welcome, Frank). We used past tense when we said an outage “occurred,” but we didn’t use passive voice. Removing ourselves and our audience from the focus of the sentence doesn’t require passive voice. It just requires restructuring the sentence to objectively describe what happened. 
+Voila. We just made the notification easy to read, difficult to misunderstand, and laid no blame. (You’re welcome, Frank.) We used past tense when we said an outage “occurred,” but we didn’t use passive voice. Removing ourselves and our audience from the focus of the sentence doesn’t require passive voice. It just requires restructuring the sentence to objectively describe what happened. 
 
 Even though we have a more informal vibe here at WaaS, technical documentation is all about helping readers find information easily so they can get sh** done quickly. While we can continue to introduce improvements and fixes in fun, attention-grabbing ways, we can also strive to use active voice to avoid confusion and misunderstanding. Put yourself in the reader’s place and ask yourself, “Could the reader misunderstand me in any way?” If the answer is yes, try to reorganize the sentence into an active, actor-verb-object construction. 
 
