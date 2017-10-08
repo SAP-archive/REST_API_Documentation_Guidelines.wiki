@@ -1,6 +1,6 @@
 # Writing-as-a-Service contents
 
-![](/img/DocGuidelinesOview.png)
+![](https://github.com/YaaS/REST_API_Documentation_Guidelines/blob/master/img/DocGuidelinesOview.png)
 
 |**Welcome**|**Blogs**|Webinars|
 |--------|--------|--------|
