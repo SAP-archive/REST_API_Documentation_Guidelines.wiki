@@ -5,3 +5,5 @@
 |**Welcome**|**Blogs**|**Webinars**|
 |--------|--------|--------|
 |[Welcome to the WaaS blog](https://github.com/YaaS/REST_API_Documentation_Guidelines/wiki)|[[Write in Active Voice|https://github.com/YaaS/REST_API_Documentation_Guidelines/wiki/003_Write-in-Active-Voice.html.md]]|Coming soon ...|
+| |[Top Tips for Using Lists](https://github.com/YaaS/REST_API_Documentation_Guidelines/wiki/004_Top_Tips_for_Using_Lists) | |
+
