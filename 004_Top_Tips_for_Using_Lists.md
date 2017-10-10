@@ -1,6 +1,7 @@
 # Top Tips for Using Lists 
 
 >“There are three kinds of people in this world: 1) People who make lists, 2) People who don't make lists, and 3) People who carve tiny Nativity scenes out of pecan hulls. I'm sorry, there isn't really a third category; it's just that a workable list needs a minimum of three items, I feel.” - Mary Roach
+
 Lists are a natural way to present items in software documentation. Anytime you document two, or more appropriately, three or more items of the same type, using a list format can: 
 
 * condense bulky text into readable phrases
