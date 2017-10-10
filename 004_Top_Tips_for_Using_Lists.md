@@ -10,7 +10,7 @@ Lists are a natural way to present items in software documentation. Anytime you 
 
 It seems like a no-brainer to use lists in your content, right? But whoa there, Nelly. Using an inappropriate list style, mixing the structure of list items, or failing to properly introduce a list can distract or confuse your readers. Following are some best practices for using, introducing, and constructing lists.
 
-For the TL;DR (too long; didn’t read) summary of this article, see the [Style and Standards guidelines](https://devportal.yaas.io/tools/documentationguidelines/index.html#BasicTextFormatting-ordered-and-unordered-lists) for lists. Read on for details and examples of those guidelines. 
+For the TL;DR (too long; didn’t read) summary of this article, see the [Style and Standards](https://devportal.yaas.io/tools/documentationguidelines/index.html#BasicTextFormatting-ordered-and-unordered-lists) for lists. Read on for details and examples of those guidelines. 
 
 ## List styles
 There are many types of list. Which type to use depends on your content and its context. Because we’re talking strictly technical documentation here, we’ll stick to the basic numbered and bulleted list styles. Lists with Roman numerals, decimals, and quad-level indentations are best reserved for dissertations, multi-volume publications, and legal documents. Technical documentation is already suspected of causing symptoms of boredom and nihilism, including: 
