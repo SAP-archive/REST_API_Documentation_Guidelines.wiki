@@ -3,9 +3,11 @@ What’s the difference between an [Oxford comma](https://en.wikipedia.org/wiki/
 An Oxford comma, or serial comma, as we’ll call it from here on, helps differentiate between the last two items in a list. A missing serial comma can create confusion about whether the statement applies to each list item individually, or whether the last two items are connected. For example, in the following statement, which does not include a serial comma, are name and ID separate values or a single value?
 
 >In your request, include the values for the request date, name and ID.
+
 How does your perception of the statement change when it includes a serial comma?
 
 >In your request, include the values for the request date, name, and ID.
+
 Clearly, the second example identifies three separate values. **Behold, the power of the serial comma.**
 
 While the NYT article declares, “The debate over commas is often a pretty inconsequential one,” we beg to differ. Just when you think the reader can deduce your intentions from the context, you’ve broken a cardinal rule of tech writing: Don’t assume anything about the reader’s prior knowledge or ability to intuit your intentions. In other words, never leave a door open to misinterpretation. We try not to write code that compilers could interpret in variable ways; why dismiss such clarity in documentation?
