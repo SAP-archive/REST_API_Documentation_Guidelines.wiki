@@ -1,3 +1,5 @@
+# Serial Commas: The Price of Omission
+
 What’s the difference between an [Oxford comma](https://en.wikipedia.org/wiki/Serial_comma) and no Oxford comma? According to a court in the state of Maine, potentially $10 million. The New York Times (NYT) recently reported a [United States Court of Appeals verdict](https://www.nytimes.com/2017/03/16/us/oxford-comma-lawsuit.html?emc=edit_nn_20170319&nl=morning-briefing&nlid=79261557&te=1) that centered on the omission of the Oxford comma in a state law regarding overtime pay, and the outsized impact of that tiny, missing punctuation mark on a labor dispute between truck drivers and a dairy farm.
 
 An Oxford comma, or serial comma, as we’ll call it from here on, helps differentiate between the last two items in a list. A missing serial comma can create confusion about whether the statement applies to each list item individually, or whether the last two items are connected. For example, in the following statement, which does not include a serial comma, are name and ID separate values or a single value?
