@@ -1,4 +1,4 @@
-# Write in active voice
+# Write in Active Voice
 
 "WaaS" up and welcome to the Writing-as-a-Service blog. Our API [Style and Standards](https://github.com/YaaS/REST_API_Documentation_Guidelines/blob/master/010_About_Style_And_Standards.html.md#style-and-standards) recommend always using active voice in technical content, and never passive voice. In this post, we'll discuss what is active voice, why it is recommended, and how to avoid its nemesis, passive voice. We'll also provide tips on how to refer to the subject of your content in active voice sentences when you need to avoid identifying the subject altogether, as in "We implemented a code change that disabled the production environment." 
 
