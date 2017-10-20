@@ -25,9 +25,9 @@ Use “the” to refer to a specific noun.
 
 > “Hey Billy, what is the name of the book you are reading?” 
 
-> “It’s ‘Justin Bieber: First Step 2 Forever.’”
+>“It’s ‘Justin Bieber: First Step 2 Forever.’”
 
-> “Billy, put the book down.”
+>“Billy, put the book down.”
 
 Use “a” or “an” to refer to any such noun.
 
