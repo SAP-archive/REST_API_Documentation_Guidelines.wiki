@@ -7,5 +7,5 @@
 |[Welcome to the WaaS blog](https://github.com/YaaS/REST_API_Documentation_Guidelines/wiki)|[Write in Active Voice](https://github.com/YaaS/REST_API_Documentation_Guidelines/wiki/003_Write-in-Active-Voice.html.md)|Coming soon ...|
 | |[Top Tips for Using Lists](https://github.com/YaaS/REST_API_Documentation_Guidelines/wiki/004_Top_Tips_for_Using_Lists) | |
 | | [Serial Commas: The Price of Omission](https://github.com/YaaS/REST_API_Documentation_Guidelines/wiki/005_Serial_Commas_The_Price_of_Omission) | |
-| | [Articles](https://github.com/YaaS/REST_API_Documentation_Guidelines/wiki/005-Articles-in-English-Grammar) | |
+| | [Articles in English Grammar](https://github.com/YaaS/REST_API_Documentation_Guidelines/wiki/005-Articles-in-English-Grammar) | |
 
