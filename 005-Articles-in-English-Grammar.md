@@ -87,6 +87,6 @@ These nouns can either take an article or stand alone, as in “time.” “What
 
 Because there’s so much more to this subject than I can include in this post, I’ll leave you with a list of articles on the use of … articles … that you can peruse at your leisure, including the Grammar Girl article referenced in the previous section. 
 
-[When to use articles before nouns](http://www.quickanddirtytips.com/education/grammar/when-to-use-articles-before-nouns), by Grammar Girl
-[Using Articles](https://owl.english.purdue.edu/owl/resource/540/01/), by Purdue Online Writing Lab
-[Articles](https://www.grammarly.com/handbook/grammar/articles/), by Grammarly Handbook
+* [When to use articles before nouns](http://www.quickanddirtytips.com/education/grammar/when-to-use-articles-before-nouns), by Grammar Girl
+* [Using Articles](https://owl.english.purdue.edu/owl/resource/540/01/), by Purdue Online Writing Lab
+* [Articles](https://www.grammarly.com/handbook/grammar/articles/), by Grammarly Handbook
