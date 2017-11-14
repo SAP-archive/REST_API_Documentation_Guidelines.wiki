@@ -8,5 +8,5 @@
 | |[Top Tips for Using Lists](https://github.com/YaaS/REST_API_Documentation_Guidelines/wiki/004_Top_Tips_for_Using_Lists) | |
 | | [Serial Commas: The Price of Omission](https://github.com/YaaS/REST_API_Documentation_Guidelines/wiki/005_Serial_Commas_The_Price_of_Omission) | |
 | | [Articles in English Grammar](https://github.com/YaaS/REST_API_Documentation_Guidelines/wiki/005-Articles-in-English-Grammar) | |
-| | [Conjunction junction, part one: Coordinating conjunctions](https://github.com/YaaS/REST_API_Documentation_Guidelines/wiki/006-Conjunction-junction-(part-one-of-a-three-part-series)) | |
+| | [Conjunction junction: Using conjunctions](https://github.com/YaaS/REST_API_Documentation_Guidelines/wiki/006-Conjunction-junction-(part-one-of-a-three-part-series)) | |
 
