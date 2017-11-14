@@ -38,6 +38,7 @@ In a list of three or more items or phrases, use a comma and a conjunction befor
 In technical writing, it’s generally a bad idea to start a sentence with a coordinating conjunction.
 
 > **No:** So now you know how to add products to your storefront.
+
 > **Yes:** Now you know how to add products to your storefront.
 
 Now that you know what coordinating conjunctions are, you can continue to use them, but with new purpose and vigor!
