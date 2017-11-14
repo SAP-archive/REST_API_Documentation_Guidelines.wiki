@@ -6,19 +6,19 @@ If you’ve ever heard the Schoolhouse Rock song “[Conjunction Junction](https
 
 English has seven coordinating conjunctions. An easy way to remember them is with the acronym FANBOYS. (Because I’m a geek, the acronym and all my examples are geeky!)
 
-* **For:** Explains a reason or purpose (just like “because”)
+* **For:** Explains a reason or purpose (just like “because”).
   I go to Comic Con every year, for I love to see my favorite celebrities.
-* **And:** Adds one thing to another
+* **And:** Adds one thing to another.
   I go to Comic Con every year to see my favorite celebrities and the people in costume.
-* **Nor:** Presents an alternative, negative idea to an already stated negative idea
+* **Nor:** Presents an alternative, negative idea to an already stated negative idea.
   I don’t go for the celebrities nor for the comic books. I really just like the people in costume.
-* **But:** Shows contrast
+* **But:** Shows contrast.
   The celebrities are a lot of fun to see, but the costumers are incredible!
-* **Or:** Presents an alternative or a choice
+* **Or:** Presents an alternative or a choice.
   Some people make their own costumes, or they buy them.
-* **Yet:** Introduces a contrasting idea that follows the preceding idea logically, similar to “but”
+* **Yet:** Introduces a contrasting idea that follows the preceding idea logically, similar to “but”.
   I always want to meet a bunch of celebrities, yet I never seem to find the time to see them at the convention.
-* **So:** Indicates effect, result or consequence
+* **So:** Indicates effect, result or consequence.
   I’ve started dating one of the costumers, so now I have an excuse to go to the convention every year.
 
 ### Using commas with coordinating conjunctions
