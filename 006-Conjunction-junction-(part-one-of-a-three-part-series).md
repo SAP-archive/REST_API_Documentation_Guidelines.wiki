@@ -21,7 +21,7 @@ English has seven coordinating conjunctions. An easy way to remember them is wit
 * **So:** Indicates effect, result or consequence
   I’ve started dating one of the costumers, so now I have an excuse to go to the convention every year.
 
-## Using commas with coordinating conjunctions
+### Using commas with coordinating conjunctions
 
 You’ll notice that in the example sentences, some of the coordinating conjunctions are preceded by a comma while others are not. There is a reason for this. If a coordinating conjunction joins two independent clauses (things that could stand alone as complete sentences), it needs a comma.
 
@@ -33,7 +33,7 @@ If the conjunction connects a phrase with two independent clauses, separate the 
 
 In a list of three or more items or phrases, use a comma and a conjunction before the final item or phrase. This is called an Oxford comma, or a serial comma. For more information about using commas, see [Serial commas: The price of omission](https://github.com/YaaS/REST_API_Documentation_Guidelines/wiki/004-Serial-Commas-The-Price-of-Omission).
 
-## Can you begin a sentence with a coordinating conjunction?
+### Can you begin a sentence with a coordinating conjunction?
 
 In technical writing, it’s generally a bad idea to start a sentence with a coordinating conjunction.
 
