@@ -96,11 +96,11 @@ Consider a few examples:
 
 > * Marie is the girl who came over for dinner last week.
 
-> Here, we have two clauses. “Marie is the girl” is the main clause, and “who came over for dinner last week” gives us more information about Marie. The word “who” acts as the subject of the dependent clause, so it is a relative pronoun.
+Here, we have two clauses. “Marie is the girl” is the main clause, and “who came over for dinner last week” gives us more information about Marie. The word “who” acts as the subject of the dependent clause, so it is a relative pronoun.
 
 > * We talked about music and movies while we ate.
 
-> Again, we have two clauses. “We talked about music and movies” is the main clause, and “while we ate” gives us more information. However, in this example, both clauses have the subject “we.” The word “while” does not act as the subject of the dependent clause, so it’s not a relative pronoun, it’s a subordinating conjunction.
+Again, we have two clauses. “We talked about music and movies” is the main clause, and “while we ate” gives us more information. However, in this example, both clauses have the subject “we.” The word “while” does not act as the subject of the dependent clause, so it’s not a relative pronoun, it’s a subordinating conjunction.
 
 Here is a full list of relative pronouns and some simple examples of their use:
 
