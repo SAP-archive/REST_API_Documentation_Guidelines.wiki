@@ -84,5 +84,42 @@ Since you already know about coordinating conjunctions, using subordinating conj
 * In response, you receive a temporary uploadLink, **where** you can upload your file.
 * Always consider limiting the number of returned documents **while** creating the queries.
 
-In part three of this series, I’ll explain how subordinating conjunctions are different from relative pronouns. Stay tuned!
+Part three of this series explains how subordinating conjunctions are different from relative pronouns.
 
+## Subordinating conjunctions vs. relative pronouns
+
+In my last two blog posts, I talked about coordinating conjunctions and subordinating conjunctions. But there is a third group of words that sometimes introduce dependent clauses: relative pronouns. Although relative pronouns look and act very similarly to coordinating conjunctions, they are different.
+
+Relative pronouns are similar to conjunctions in that they link a dependent clause and an independent clause. The difference is that a relative pronoun doesn't just bring attention to the clause, it actually plays the role of the noun in the clause. They act as the subject of a dependent clause, whereas subordinating conjunctions do not. Subordinating conjunctions are followed by the subject of their clause.
+
+Consider a few examples:
+
+> * Marie is the girl who came over for dinner last week.
+
+> Here, we have two clauses. “Marie is the girl” is the main clause, and “who came over for dinner last week” gives us more information about Marie. The word “who” acts as the subject of the dependent clause, so it is a relative pronoun.
+
+> * We talked about music and movies while we ate.
+
+> Again, we have two clauses. “We talked about music and movies” is the main clause, and “while we ate” gives us more information. However, in this example, both clauses have the subject “we.” The word “while” does not act as the subject of the dependent clause, so it’s not a relative pronoun, it’s a subordinating conjunction.
+
+Here is a full list of relative pronouns and some simple examples of their use:
+
+* That: refers to a specific thing previously mentioned, known, or understood. We went to see the movie that everyone is talking about.
+* When: at or on which (referring to a time or circumstance). There are so many great movies these days. I remember a time when most superhero movies were terrible.
+* Which: refers to something previously mentioned when introducing a clause giving further information. We didn’t buy any popcorn, which was a big mistake.
+* Who or whom: introduces a clause giving further information about a person or people previously mentioned. Even superheroes who aren’t popular can have a hit movie.
+* Whose: used to indicate that the following noun belongs to or is associated with the person or thing mentioned in the previous clause. I have a friend whose movie-viewing habits are terrible.
+
+Sometimes whichever, whoever, and whatever function as relative pronouns as well.
+
+* Whichever: used to emphasize a lack of restriction in selecting one of a definite set of alternatives. You may see whichever movie you like.
+* Whoever: used to emphasize a lack of restriction in referring to any person, no matter which. I’m going to have fun, whoever I take to the movies.
+* Whatever: used to emphasize a lack of restriction in referring to any thing or amount, no matter what. Whatever type of movie you enjoy, you’ll find it at the film festival.
+
+Here are a few examples of relative pronouns you might see in your own documentation:
+
+* The content is the part of the file that includes the body of your document.
+* The exception to the rule is when your document contains content that is reused in multiple documents.
+* You can also use the OAuth service, which has its own independent site with documentation.
+
+Now you know all about coordinating conjunctions, subordinating conjunctions, and relative pronouns, which you can use to link clauses within a sentence.
