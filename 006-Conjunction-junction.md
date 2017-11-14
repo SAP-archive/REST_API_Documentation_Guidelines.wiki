@@ -45,7 +45,7 @@ Now that you know what coordinating conjunctions are, you can continue to use th
 
 ## Subordinating conjunctions
 
-There are two types of conjunctions in English. In my last blog post, we talked about coordinating conjunctions. Subordinating conjunctions join dependent clauses to independent clauses, or introduce adverb clauses. Subordinating conjunctions can be difficult to recognize, but they are not hard to master. In fact, you probably use them all the time without even noticing. Let’s take a closer look to see what’s going on.
+There are two types of conjunctions in English. In the last section, we talked about coordinating conjunctions. Subordinating conjunctions join dependent clauses to independent clauses, or introduce adverb clauses. Subordinating conjunctions can be difficult to recognize, but they are not hard to master. In fact, you probably use them all the time without even noticing. Let’s take a closer look to see what’s going on.
 
 A subordinating conjunction is a word that connects a main clause to a subordinate clause. A main clause is an independent clause that can stand by itself as a sentence; it does not need any additional information to work. For example, "The student failed the test" is a main clause.
 
@@ -84,11 +84,11 @@ Since you already know about coordinating conjunctions, using subordinating conj
 * In response, you receive a temporary `uploadLink`, **where** you can upload your file.
 * Always consider limiting the number of returned documents **while** creating the queries.
 
-Part three of this series explains how subordinating conjunctions are different from relative pronouns.
+The third part of this blog post explains how subordinating conjunctions are different from relative pronouns.
 
 ## Subordinating conjunctions vs. relative pronouns
 
-In my last two blog posts, I talked about coordinating conjunctions and subordinating conjunctions. But there is a third group of words that sometimes introduce dependent clauses: relative pronouns. Although relative pronouns look and act very similarly to coordinating conjunctions, they are different.
+There is a third group of words, besides coordinating and subordinating conjunctions, that sometimes introduce dependent clauses: relative pronouns. Although relative pronouns look and act very similarly to coordinating conjunctions, they are different.
 
 Relative pronouns are similar to conjunctions in that they link a dependent clause and an independent clause. The difference is that a relative pronoun doesn't just bring attention to the clause, it actually plays the role of the noun in the clause. They act as the subject of a dependent clause, whereas subordinating conjunctions do not. Subordinating conjunctions are followed by the subject of their clause.
 
