@@ -81,7 +81,7 @@ Since you already know about coordinating conjunctions, using subordinating conj
 * You receive a `200 OK` response **if** the ETag provided in the If-None-Match header is correct. 
 * The example request requires the `image/jpeg` content type, **since** it is explicitly specified in the request above.
 * You can use the same token for all subsequent requests **until** the token expires.
-* In response, you receive a temporary uploadLink, **where** you can upload your file.
+* In response, you receive a temporary `uploadLink`, **where** you can upload your file.
 * Always consider limiting the number of returned documents **while** creating the queries.
 
 Part three of this series explains how subordinating conjunctions are different from relative pronouns.
@@ -104,22 +104,22 @@ Consider a few examples:
 
 Here is a full list of relative pronouns and some simple examples of their use:
 
-* That: refers to a specific thing previously mentioned, known, or understood. We went to see the movie that everyone is talking about.
-* When: at or on which (referring to a time or circumstance). There are so many great movies these days. I remember a time when most superhero movies were terrible.
-* Which: refers to something previously mentioned when introducing a clause giving further information. We didn’t buy any popcorn, which was a big mistake.
-* Who or whom: introduces a clause giving further information about a person or people previously mentioned. Even superheroes who aren’t popular can have a hit movie.
-* Whose: used to indicate that the following noun belongs to or is associated with the person or thing mentioned in the previous clause. I have a friend whose movie-viewing habits are terrible.
+* **That:** refers to a specific thing previously mentioned, known, or understood. We went to see the movie that everyone is talking about.
+* **When:** at or on which (referring to a time or circumstance). There are so many great movies these days. I remember a time when most superhero movies were terrible.
+* **Which:** refers to something previously mentioned when introducing a clause giving further information. We didn’t buy any popcorn, which was a big mistake.
+* **Who** or **whom:** introduces a clause giving further information about a person or people previously mentioned. Even superheroes who aren’t popular can have a hit movie.
+* **Whose:** used to indicate that the following noun belongs to or is associated with the person or thing mentioned in the previous clause. I have a friend whose movie-viewing habits are terrible.
 
 Sometimes whichever, whoever, and whatever function as relative pronouns as well.
 
-* Whichever: used to emphasize a lack of restriction in selecting one of a definite set of alternatives. You may see whichever movie you like.
-* Whoever: used to emphasize a lack of restriction in referring to any person, no matter which. I’m going to have fun, whoever I take to the movies.
-* Whatever: used to emphasize a lack of restriction in referring to any thing or amount, no matter what. Whatever type of movie you enjoy, you’ll find it at the film festival.
+* **Whichever:** used to emphasize a lack of restriction in selecting one of a definite set of alternatives. You may see whichever movie you like.
+* **Whoever:** used to emphasize a lack of restriction in referring to any person, no matter which. I’m going to have fun, whoever I take to the movies.
+* **Whatever:** used to emphasize a lack of restriction in referring to any thing or amount, no matter what. Whatever type of movie you enjoy, you’ll find it at the film festival.
 
 Here are a few examples of relative pronouns you might see in your own documentation:
 
-* The content is the part of the file that includes the body of your document.
-* The exception to the rule is when your document contains content that is reused in multiple documents.
-* You can also use the OAuth service, which has its own independent site with documentation.
+* The content is the part of the file **that** includes the body of your document.
+* The exception to the rule is **when** your document contains content that is reused in multiple documents.
+* You can also use the OAuth service, **which** has its own independent site with documentation.
 
 Now you know all about coordinating conjunctions, subordinating conjunctions, and relative pronouns, which you can use to link clauses within a sentence.
