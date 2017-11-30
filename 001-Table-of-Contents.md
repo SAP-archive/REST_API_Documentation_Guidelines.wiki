@@ -9,4 +9,5 @@
 | | [Serial Commas: The Price of Omission](https://github.com/YaaS/REST_API_Documentation_Guidelines/wiki/005_Serial_Commas_The_Price_of_Omission) | |
 | | [Articles in English Grammar](https://github.com/YaaS/REST_API_Documentation_Guidelines/wiki/005-Articles-in-English-Grammar) | |
 | | [Conjunction junction: Using conjunctions](https://github.com/YaaS/REST_API_Documentation_Guidelines/wiki/006-Conjunction-junction) | |
+| | [Point of order: The order of adjectives in English](https://github.com/YaaS/REST_API_Documentation_Guidelines/wiki/007-Point-of-Order) | |
 
