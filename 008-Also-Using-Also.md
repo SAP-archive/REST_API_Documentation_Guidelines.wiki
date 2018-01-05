@@ -1,4 +1,4 @@
-## Also using “Also”
+## Also using Also: How to use the word "Also" in English
 
 “Also” is an English adverb meaning “In addition,” or “too.” But there are specific rules about when and where to use it in a sentence.
 
