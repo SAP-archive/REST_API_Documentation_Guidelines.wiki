@@ -1,4 +1,4 @@
-## Writing-as-a-Service (WaaS): Also using “Also”
+## Also using “Also”
 
 “Also” is an English adverb meaning “In addition,” or “too.” But there are specific rules about when and where to use it in a sentence.
 
