@@ -19,11 +19,13 @@ Just like with any adverb, you can also use “also” to begin a sentence, as l
 
 Some examples you might run into while writing documentation:
 :no_entry: Apply this rule **also** to the files associated with the charts, such as README.md and NOTES.txt files.
+
 :white_check_mark: **Also** apply this rule to the files associated with the charts, such as README.md and NOTES.txt files.
 
 In the example above, “also” comes before the action verb “apply.”
 
 :no_entry: The visualization pane allows you **also** to set a time window in which you would like to analyze the metrics.
+
 :white_check_mark: The visualization pane **also** allows you to set a time window in which you would like to analyze the metrics.
 
 In this example, “also” comes before the action verb “allows.”
