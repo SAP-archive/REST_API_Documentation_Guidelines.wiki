@@ -23,7 +23,7 @@ Some examples you might run into while writing documentation:
 
 In the example above, “also” comes before the action verb “apply.”
 
-* **Incorrect:** The visualization pane allows you **also** to set a time window in which you would like to analyze the metrics.
+:no_entry: The visualization pane allows you **also** to set a time window in which you would like to analyze the metrics.
 * **Correct:** The visualization pane **also** allows you to set a time window in which you would like to analyze the metrics.
 
 In this example, “also” comes before the action verb “allows.”
