@@ -45,7 +45,7 @@ Instead, it should say:
 In this case, **only** is an adverb, so it comes between the subject (The Profile Management service) and the main verb (supports).
 
 Can you spot what’s wrong in the following sentence?
-* _This filter allows events **only** that have the **operation** parameter set to **UPDATE** and the updated properties include such stored under the `observations.web.*.predominanttimezone` path._
+* _This filter allows events only that have the **operation** parameter set to **UPDATE** and the updated properties include such stored under the `observations.web.*.predominanttimezone` path._
 
 Now that you know how to use **only**, you can avoid making a monstrous mistake in your writing!
 
