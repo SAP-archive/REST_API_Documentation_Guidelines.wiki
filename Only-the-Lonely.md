@@ -1,4 +1,4 @@
-**Only** is a strange word in English. You can use it as an adjective or an adverb, and what type of word it is determines where we can place it in a sentence. It’s easy to trip on this, especially for non-native English speakers and writers. First, let’s talk about its different uses. Because this is a monster of a topic, I’m going to use examples referring to my favorite monster!
+**Only** is a strange word in English. You can use it as an adjective or an adverb, and what type of word it is determines where you can place it in a sentence. It’s easy to trip on this, especially for non-native English speakers and writers. First, let’s talk about its different uses. Because this is a monster of a topic, I’m going to use examples referring to my favorite monster!
 
 ### _Only_ as an adverb
 We use **only** as an adverb to mean that something is limited to some people or things. For example:
