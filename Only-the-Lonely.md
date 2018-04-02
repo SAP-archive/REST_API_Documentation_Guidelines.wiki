@@ -14,7 +14,7 @@ We use only as an adjective to mean that there is just one or very few of someth
 * _Keeping away from a monster attack is the **only** thing that is important to me._
 
 ### The position of _only_
-Where does **only** go in a sentence? As an adjective, we use **only** in front of a noun, or before another adjective. For example, here’s only used in front of a noun:
+Where does **only** go in a sentence? As an adjective, we use **only** in front of a noun, or before another adjective. For example, here’s **only** used in front of a noun:
 * _Is that your **only** copy of the Godzilla DVD?_
 * _Innocent children are the **only** people who can calm Godzilla down._
 
@@ -25,12 +25,12 @@ We can use **only** as an adverb in different positions, depending on its focus.
 * _**Only** the professor knows how to defeat Godzilla for good._
 * _**Only** the super-weapon can harm the giant monster._
 
-If the focus is on another part of the sentence, we put **only** in the normal spot for adverbs: between the subject and the main verb, or after the modal verb or first auxiliary verb, or after “be” as a main verb:
+If the focus is on another part of the sentence, we put **only** in the normal spot for adverbs: between the subject and the main verb, after the modal verb or first auxiliary verb, or after “be” as a main verb:
 * _I **only** watch Godzilla movie marathons once a year. (between the subject “I” and the main verb “watch”)_
 * _I had **only** arrived last night, so I missed Godzilla’s rampage. (after “had,” the first auxiliary verb)_
 * _Godzilla’s first film was made in 1954, so technically he is **only** 64 years old. (after “is,” the main verb)_
 
-If the focus is a whole clause, we put only in the front of the clause:
+If the focus is a whole clause, we put **only** in the front of the clause:
 * _Godzilla can breathe radioactive fire, but **only** when he is very angry._
 
 ### Using _only_ in technical writing
