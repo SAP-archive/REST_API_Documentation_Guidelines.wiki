@@ -1,6 +1,6 @@
 **Only** is a strange word in English. It can be used as an adjective or an adverb, and what type of word it is determines where we can place it in a sentence. It’s easy to trip on this, especially for non-native English speakers and writers. First, let’s talk about its different uses. Because this is a monster of a topic, I’m going to be using examples referring to my favorite monster!
 
-### Only as an adverb
+### _Only_ as an adverb
 We use **only** as an adverb to mean that something is limited to some people or things. For example:
 * _The new Godzilla series is **only** available on Netflix._
 * _**Only** a few buildings survived Godzilla’s rampage without any damage._
@@ -8,12 +8,12 @@ We use **only** as an adverb to mean that something is limited to some people or
 **Only** can also mean “simply,” as in:
 * _Godzilla is **only** the most powerful monster in the world!_
 
-### **Only** as an adjective
+### _Only_ as an adjective
 We use only as an adjective to mean that there is just one or very few of something. For example:
 * _Godzilla was the **only** monster who could stop the alien invasion._
 * _Keeping away from a monster attack is the **only** thing that is important to me._
 
-### The position of Only
+### The position of _only_
 Where does **only** go in a sentence? As an adjective, we use **only** in front of a noun, or before another adjective. For example, here’s only used in front of a noun:
 * _Is that your **only** copy of the Godzilla DVD?_
 * _Innocent children are the **only** people who can calm Godzilla down._
@@ -33,7 +33,7 @@ If the focus is on another part of the sentence, we put **only** in the normal s
 If the focus is a whole clause, we put only in the front of the clause:
 * _Godzilla can breathe radioactive fire, but **only** when he is very angry._
 
-### Using Only in technical writing
+### Using _only_ in technical writing
 Now let’s take a look at some examples you might see in your own technical writing. 
 
 Only in very limited circumstances do we place **only** at the end of a sentence. This, for example, is wrong:
