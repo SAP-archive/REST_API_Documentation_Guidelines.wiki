@@ -8,7 +8,7 @@ We use **only** as an adverb to mean that something is limited to some people or
 **Only** can also mean “simply,” as in:
 * _Godzilla is **only** the most powerful monster in the world!_
 
-**Only** as an adjective
+### **Only** as an adjective
 We use only as an adjective to mean that there is just one or very few of something. For example:
 * _Godzilla was the **only** monster who could stop the alien invasion._
 * _Keeping away from a monster attack is the **only** thing that is important to me._
