@@ -22,7 +22,7 @@ Here, **only** is used in front of another adjective:
 * _There are **only** four Godzilla experts in the world._
 
 We can use **only** as an adverb in different positions, depending on its focus. If the subject is the focus, we put **only** at the beginning of the sentence:
-* _**Only** the professor knows how to defeat Godzilla for good._
+* _**Only** Professor Hijimoto knows how to defeat Godzilla for good._
 * _**Only** the super-weapon can harm the giant monster._
 
 If the focus is on another part of the sentence, we put **only** in the normal spot for adverbs: between the subject and the main verb, after the modal verb or first auxiliary verb, or after “be” as a main verb:
@@ -42,12 +42,12 @@ Only in very limited circumstances do we place **only** at the end of a sentence
 Instead, it should say:
 * _The Profile Management service **only** supports the [anonymous authentication flow](#anonymousFlow)._
 
-In this case, **only** is an adverb, so it comes between the subject (The Profile Management service) and the main verb (supports).
+In this case, **only** is an adverb, so it comes between the subject (the Profile Management service) and the main verb (supports).
 
 Can you spot what’s wrong in the following sentence?
 * _This filter allows events only that have the **operation** parameter set to **UPDATE** and the updated properties include events stored under the `observations.web.*.predominanttimezone` path._
 
-That's right! **Only** is an adverb, so it goes between the subject (This filter) and the main verb (allows).
+That's right! **Only** is an adverb, so it goes between the subject (filter) and the main verb (allows).
 
 Now that you know how to use **only**, you can avoid making a monstrous mistake in your writing!
 
