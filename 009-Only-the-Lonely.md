@@ -36,15 +36,15 @@ If the focus is a whole clause, we put **only** in the front of the clause:
 ### Using _only_ in technical writing
 Now let’s take a look at some examples you might see in your own technical writing. 
 
-Only in very limited circumstances do we place **only** at the end of a sentence. This, for example, is wrong:
+Only in very limited circumstances do we place **only** at the end of a sentence. This, for example, is wrong:<br>
 :no_entry: _The Profile Management service supports the [anonymous authentication flow](#anonymousFlow) **only**._
 
-Instead, it should say:
+Instead, it should say:<br>
 :white_check_mark: _The Profile Management service **only** supports the [anonymous authentication flow](#anonymousFlow)._
 
 In this case, **only** is an adverb, so it comes between the subject (the Profile Management service) and the main verb (supports).
 
-Can you spot what’s wrong in the following sentence?
+Can you spot what’s wrong in the following sentence?<br>
 :no_entry: _This filter allows events only that have the **operation** parameter set to **UPDATE** and the updated properties include events stored under the `observations.web.*.predominanttimezone` path._
 
 That's right! **Only** is an adverb, so it goes between the subject (filter) and the main verb (allows).
